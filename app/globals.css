@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-display: var(--font-display), "Plus Jakarta Sans", sans-serif;
+  --font-sans: var(--font-body), "Work Sans", sans-serif;
+  --font-mono: var(--font-mono), "IBM Plex Mono", monospace;
+}
+
+.wttj-grid-bg {
+  background-color: #fbf9f7;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.03) 0px,
+      rgba(0, 0, 0, 0.03) 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.03) 0px,
+      rgba(0, 0, 0, 0.03) 1px,
+      transparent 1px,
+      transparent 16px
+    );
+}
+
+.wttj-disabled-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ffffff 0px,
+    #ffffff 6px,
+    #f3f3f3 6px,
+    #f3f3f3 12px
+  );
+}
+
+.font-display {
+  font-family: var(--font-display), "Plus Jakarta Sans", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

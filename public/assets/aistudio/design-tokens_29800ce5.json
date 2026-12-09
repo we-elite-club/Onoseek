@@ -1,0 +1,643 @@
+{
+  "color": {
+    "primary": {
+      "$value": "#FFCD00",
+      "$type": "color",
+      "$description": "Brand CTA, active indicators",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "primary-hover": {
+      "$value": "#E5B800",
+      "$type": "color",
+      "$description": "Brand button hover",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "primary-tint-strong": {
+      "$value": "#FFE166",
+      "$type": "color",
+      "$description": "Selected pill tab, highlighted hero words",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "primary-tint-hover": {
+      "$value": "#FFF1B2",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "primary-tint-subtle": {
+      "$value": "#FFF8D9",
+      "$type": "color",
+      "$description": "Announcement bar, disabled brand tags",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "text-primary": {
+      "$value": "#000000",
+      "$type": "color",
+      "$description": "Text, default CTA fill, icons",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "text-secondary": {
+      "$value": "#212121",
+      "$type": "color",
+      "$description": "Secondary text, black-button hover",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "text-on-brand-banner": {
+      "$value": "#423500",
+      "$type": "color",
+      "$description": "Umber text on yellow tints",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "text-disabled": {
+      "$value": "#989898",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "surface": {
+      "$value": "#FBF9F7",
+      "$type": "color",
+      "$description": "Default page background",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "surface-warm": {
+      "$value": "#F6F3EF",
+      "$type": "color",
+      "$description": "Secondary band, hairlines",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "surface-elevated": {
+      "$value": "#FFFFFF",
+      "$type": "color",
+      "$description": "Cards, nav, modals",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "surface-disabled": {
+      "$value": "#F3F3F3",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "border": {
+      "$value": "#DEDEDE",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "border-hover": {
+      "$value": "#BDBDBD",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "border-subtle": {
+      "$value": "#F6F3EF",
+      "$type": "color",
+      "$description": "Secondary band, hairlines",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter",
+          "confidence": "high"
+        }
+      }
+    },
+    "accent-violet": {
+      "$value": "#C9C9FF",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "accent-green": {
+      "$value": "#CFEBB0",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "success-bg": {
+      "$value": "#E7FBD3",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "info-bg": {
+      "$value": "#E0F5FF",
+      "$type": "color",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    }
+  },
+  "typography": {
+    "font-family": {
+      "display-hero": {
+        "$value": "welcome-font, sans-serif",
+        "$type": "fontFamily",
+        "$description": "Hero title",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "title-card": {
+        "$value": "Work Sans, sans-serif",
+        "$type": "fontFamily",
+        "$description": "Card titles (Work Sans)",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      }
+    },
+    "font-size": {
+      "display-hero": {
+        "$value": "3rem",
+        "$type": "dimension",
+        "$description": "Hero title",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "display-feature": {
+        "$value": "2rem",
+        "$type": "dimension",
+        "$description": "Feature headings",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "title-section": {
+        "$value": "1.5rem",
+        "$type": "dimension",
+        "$description": "Section titles",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "highlight": {
+        "$value": "1.125rem",
+        "$type": "dimension",
+        "$description": "Highlight paragraphs",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "title-card": {
+        "$value": "1.125rem",
+        "$type": "dimension",
+        "$description": "Card titles (Work Sans)",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "body": {
+        "$value": "1rem",
+        "$type": "dimension",
+        "$description": "Default text",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "body-long": {
+        "$value": "1rem",
+        "$type": "dimension",
+        "$description": "Longer paragraphs",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "caption": {
+        "$value": "0.875rem",
+        "$type": "dimension",
+        "$description": "Meta, tags",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      }
+    },
+    "font-weight": {
+      "display-hero": {
+        "$value": 900,
+        "$type": "fontWeight",
+        "$description": "Hero title",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "display-feature": {
+        "$value": 900,
+        "$type": "fontWeight",
+        "$description": "Feature headings",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "title-section": {
+        "$value": 700,
+        "$type": "fontWeight",
+        "$description": "Section titles",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "highlight": {
+        "$value": 700,
+        "$type": "fontWeight",
+        "$description": "Highlight paragraphs",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "title-card": {
+        "$value": 700,
+        "$type": "fontWeight",
+        "$description": "Card titles (Work Sans)",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "body": {
+        "$value": 400,
+        "$type": "fontWeight",
+        "$description": "Default text",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "body-long": {
+        "$value": 500,
+        "$type": "fontWeight",
+        "$description": "Longer paragraphs",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "caption": {
+        "$value": 600,
+        "$type": "fontWeight",
+        "$description": "Meta, tags",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      }
+    },
+    "line-height": {
+      "display-hero": {
+        "$value": 1.2,
+        "$type": "number",
+        "$description": "Hero title",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "display-feature": {
+        "$value": 1.2,
+        "$type": "number",
+        "$description": "Feature headings",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "title-section": {
+        "$value": 1.2,
+        "$type": "number",
+        "$description": "Section titles",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "highlight": {
+        "$value": 1.2,
+        "$type": "number",
+        "$description": "Highlight paragraphs",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "title-card": {
+        "$value": 1.2,
+        "$type": "number",
+        "$description": "Card titles (Work Sans)",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "body": {
+        "$value": "24px",
+        "$type": "dimension",
+        "$description": "Default text",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "body-long": {
+        "$value": 1.5,
+        "$type": "number",
+        "$description": "Longer paragraphs",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      },
+      "caption": {
+        "$value": 1.2,
+        "$type": "number",
+        "$description": "Meta, tags",
+        "$extensions": {
+          "anydesign": {
+            "source": "design.md frontmatter"
+          }
+        }
+      }
+    }
+  },
+  "spacing": {
+    "base": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "4": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "8": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "12": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "16": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "32": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "64": {
+      "$value": "64px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "80": {
+      "$value": "80px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "192": {
+      "$value": "192px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    }
+  },
+  "radius": {
+    "control": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    }
+  },
+  "shadow": {
+    "elevation-10": {
+      "$value": "0 1px 2px 0 #0000000a",
+      "$type": "shadow",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "elevation-20": {
+      "$value": "0 4px 6px 0 #0000000a",
+      "$type": "shadow",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "elevation-30": {
+      "$value": "0 4px 6px 0 #00000014",
+      "$type": "shadow",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "elevation-40": {
+      "$value": "0 6px 8px 0 #0000001f",
+      "$type": "shadow",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "elevation-50": {
+      "$value": "0 12px 16px 0 #0000001f",
+      "$type": "shadow",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "elevation-60": {
+      "$value": "0 12px 32px 0 #00000029",
+      "$type": "shadow",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    },
+    "focus-ring": {
+      "$value": "inset 0 0 0 2px #FFCD00",
+      "$type": "shadow",
+      "$extensions": {
+        "anydesign": {
+          "source": "design.md frontmatter"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "anydesign": {
+      "source": "https://www.welcometothejungle.com/en/",
+      "captured_at": "2026-12-06",
+      "method": "generated from design.md by scripts/build_tokens_json.py",
+      "spec": "W3C Design Tokens Community Group 2025.10"
+    }
+  }
+}

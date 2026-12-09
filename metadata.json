@@ -1,0 +1,8 @@
+{
+  "name": "Pathfinder — Job Search Assistant",
+  "description": "Plan career paths, manage your application pipeline, research companies, find work emails from LinkedIn, prepare for interviews, and compare job offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
